@@ -15,7 +15,7 @@ permalink: /stream
 
         {% if post.link %}
             {% if post.type == "video" %}
-                <p><iframe width="560" height="315"
+                <p><iframe referrerpolicy="strict-origin-when-cross-origin" width="560" height="315"
                 src="https://www.youtube.com/embed/{{ post.video_id | uri_escape }}" frameborder="0" 
                 allowfullscreen></iframe></p>
             {% else %}
