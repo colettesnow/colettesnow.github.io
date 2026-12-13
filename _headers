@@ -8,10 +8,16 @@
 
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
-  
+
 /.well-known/openpgpkey/*
   Access-Control-Allow-Origin: *
 
 /public.pgp
   Content-Type: text/plain
   Access-Control-Allow-Origin: *
+
+/.well-known/openpgpkey/colettesnow.com/hu/9uke8nhez33pmnytfuwrwo9xuhaxc4ja
+  Content-Type: application/octet-stream
+
+/.well-known/openpgpkey/hu/9uke8nhez33pmnytfuwrwo9xuhaxc4ja
+  Content-Type: application/octet-stream
